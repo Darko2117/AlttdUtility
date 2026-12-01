@@ -5,7 +5,7 @@ relates-to:
   - src/main/java/com/darko/main/common/register/Register.java
   - src/main/java/com/darko/main/common/config/Config.java
   - src/main/resources/plugin.yml
-checked: 2026-12-01 21:24:04
+checked: 2026-12-01 21:26:47
 ---
 # The feature reference, `docs/FEATURES.md`
 

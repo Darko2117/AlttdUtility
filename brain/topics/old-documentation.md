@@ -1,13 +1,13 @@
 ---
 read-when: When something in the project points at a file of the old documentation.
 relates-to: none
-checked: 2026-12-01 21:25:14
+checked: 2026-12-01 21:26:47
 ---
 # Where the old documentation went
 
 The old documentation is in the repository's history up to the commit `a5bde4f`. It was rebuilt into this Brain by seed version 5 on 2026-12-01.
 
-What pointed at the old files when the rebuild closed: `README.md` (lines 12 to 15, 81 and 88) and `docs/FEATURES.md` (lines 18 and 59) cite `AGENTS.md`, whose knowledge moved here, and `CLAUDE.md` as the full guide. They are re-pointed to the Brain in a commit of their own, with the user's agreement. No code, comment or string cites the old files, and `docs/open-questions.md` is named nowhere.
+What pointed at the old files when the rebuild closed: `README.md` (lines 12 to 15, 81 and 88) and `docs/FEATURES.md` (lines 18 and 59) cite `AGENTS.md`, whose knowledge moved here, and `CLAUDE.md` as the full guide. They were re-pointed to the Brain's pages in a commit of their own after the rebuild's finish, with the user's agreement: the AI-agent note in `README.md` to `brain/` and its map, its two "see `AGENTS.md`" lines to `brain/topics/lifecycle-and-reload.md`, `brain/topics/feature-wiring.md` and `brain/topics/code-style.md`, and `docs/FEATURES.md`'s two to `brain/topics/feature-wiring.md` and `brain/topics/quirks.md`. No code, comment or string cites the old files, and `docs/open-questions.md` is named nowhere.
 
 ## What was agreed
 

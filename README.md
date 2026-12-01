@@ -9,10 +9,10 @@ and integrations with other server plugins).
 - **Build tool:** Maven
 - **Main class:** `com.darko.main.AlttdUtility`
 
-> **Working on this repo with an AI agent?** Start with [`AGENTS.md`](AGENTS.md) (architecture,
-> the feature-wiring pattern, conventions, and known quirks) and
+> **Working on this repo with an AI agent?** Start with the project's Brain, [`brain/`](brain/README.md), whose
+> [`map`](brain/map.md) leads to the architecture, the feature-wiring pattern, conventions, and known quirks, and
 > [`docs/FEATURES.md`](docs/FEATURES.md) (the full feature/command/permission catalog).
-> [`CLAUDE.md`](CLAUDE.md) imports the same guide for Claude Code.
+> [`CLAUDE.md`](CLAUDE.md) loads the Brain for Claude Code; [`AGENTS.md`](AGENTS.md) points other AI tools at it.
 
 ## Building
 
@@ -78,11 +78,11 @@ lib/                           # local system-scoped dependency jars
 ```
 
 For the architecture, lifecycle, and the exact steps to add a feature, see
-[`AGENTS.md`](AGENTS.md).
+[`brain/topics/lifecycle-and-reload.md`](brain/topics/lifecycle-and-reload.md) and [`brain/topics/feature-wiring.md`](brain/topics/feature-wiring.md).
 
 ## Contributing
 
 There is no formal test suite; validate changes by building with `mvn clean package` and testing
 on a Paper 1.21.7 server. Please keep the five wiring points (class, `Register`, `Config` toggle,
 `plugin.yml`, `Reload`) in sync when adding or changing features, and match the existing code
-style described in [`AGENTS.md`](AGENTS.md).
+style described in [`brain/topics/code-style.md`](brain/topics/code-style.md).

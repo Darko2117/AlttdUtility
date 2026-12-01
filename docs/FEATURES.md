@@ -15,7 +15,7 @@ places that must agree for a feature to work.
 - Descriptions are concise summaries; read the class for exact behaviour.
 
 > When editing a feature, keep the class, `Register`, the `Config` toggle list, `plugin.yml`,
-> and (if used) `Reload` in sync. See [`../AGENTS.md`](../AGENTS.md).
+> and (if used) `Reload` in sync. See [`../brain/topics/feature-wiring.md`](../brain/topics/feature-wiring.md).
 
 ---
 
@@ -56,7 +56,7 @@ places that must agree for a feature to work.
 
 **Declared but not wired:** `plugin.yml` also declares `prefixhistory` (with a typo,
 `premission:`) but no executor is registered for it, and `togglegc` is commented out. See
-"Known quirks" in [`../AGENTS.md`](../AGENTS.md).
+"Known quirks" in [`../brain/topics/quirks.md`](../brain/topics/quirks.md).
 
 ---
 
