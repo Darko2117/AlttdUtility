@@ -12,5 +12,6 @@
       "Bash(wc:*)",
       "Bash(tree:*)"
     ]
-  }
+  },
+  "autoMemoryEnabled": false
 }

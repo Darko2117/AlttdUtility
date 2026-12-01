@@ -1,0 +1,3 @@
+brain/map.md merge=union
+brain/** text eol=lf
+.claude/rules/brain/** text eol=lf
