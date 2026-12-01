@@ -23,4 +23,4 @@ The knowledge is on the pages under `topics/`, one topic per page. When the proj
 
 ## Where it came from
 
-Grown from seed version 5 on 2026-12-01.
+Grown from seed version 5 on 2026-12-01, and brought up to version 6 on 2026-12-01.

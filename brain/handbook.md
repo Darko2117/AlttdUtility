@@ -89,6 +89,7 @@ Raised on 2026-11-20, not answered yet. It decides whether sessions can stay in 
 Each section of a page is one entry.
 
 - **The heading** says what the entry is, and names its kind when it has one: `Decision:`, `Problem:`, `How-to:`, `Finding:`, `Open question:`, `Idea:`, `Rule:`. A section that only explains how something works needs no kind.
+- **A number that something outside the Brain cites** stays in the entry's heading, after the kind: `## Decision D-17: the demo never saves`. One search then still finds every entry of a kind, and another finds the number.
 - **Every entry says how it is known**: the user said it, it was seen in a named file, it was tested, it was read at a link, or it is a guess. Give the date. When a whole page comes from one source, say so once, in a line under the title.
 - **A claim about the project names the file it is about**, as a path in backticks.
 - **Write for a reader who was not there**: present tense, full sentences, no "as discussed" and no "yesterday".
