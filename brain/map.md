@@ -3,7 +3,6 @@
 One line for every page, saying when to read it. Read a page when its line fits what you are about to discuss or change.
 
 - [brain/handbook.md](handbook.md): Before the first change to the Brain in a session, and before splitting a page, running the check or tidying up.
-- [brain/rebuild.md](rebuild.md): While the Brain is being rebuilt, whenever the Brain has nothing on a topic. The old file that still holds it is listed there.
 
 ## Topics
 
@@ -13,4 +12,5 @@ One line for every page, saying when to read it. Read a page when its line fits 
 - [brain/topics/feature-wiring.md](topics/feature-wiring.md): Before adding, changing or removing a feature, a command, a permission, a config toggle, a config value or a player message.
 - [brain/topics/lifecycle-and-reload.md](topics/lifecycle-and-reload.md): Before changing the plugin's startup, shutdown or reload, the soft-dependency checks, repeating tasks, the database or the WorldGuard flags.
 - [brain/topics/logging.md](topics/logging.md): Before adding a log type, firing a log, or changing how logs are written, rotated or searched.
+- [brain/topics/old-documentation.md](topics/old-documentation.md): When something in the project points at a file of the old documentation.
 - [brain/topics/quirks.md](topics/quirks.md): Before "fixing" anything that looks wrong in `pom.xml` or `plugin.yml`, or wiring up a toggle or command that does nothing.
